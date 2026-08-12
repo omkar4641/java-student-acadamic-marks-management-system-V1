@@ -66,16 +66,13 @@ This project helped me apply the following concepts in a practical application:
 ## 📂 Project Structure
 
 ```text
-java-student-management-system/
+java-student-academic-marks-management-system-V1/
 │
-├── src/
-│   └── ...java files
-│
-├── data/
-│   └── ...stored student data files
-│
-├── README.md
-└── .gitignore
+├── Main.java
+├── Teacher.java
+├── Student.java
+├── FileManager.java
+├── Student.txt
 ```
 
 > The exact structure may vary depending on the implementation.
