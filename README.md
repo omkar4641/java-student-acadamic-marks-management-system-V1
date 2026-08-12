@@ -95,7 +95,8 @@ Open the project in an IDE such as:
 
 ### 3. Compile and run
 
-Run the main Java class of the application.
+Compile:javac main.java
+Run:java main.java
 
 ## 💻 Application Flow
 
